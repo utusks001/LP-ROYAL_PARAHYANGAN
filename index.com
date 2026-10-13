@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta name="facebook-domain-verification" content="zjyqb6tzjpvudgg53roh4sh3t9vuae" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,8 +12,8 @@
 
 <!-- Meta Pixel: ganti PIXEL_ID di bagian KONFIGURASI (script di bawah) -->
 <script>
-var PIXEL_ID="GANTI_PIXEL_ID";
-if(PIXEL_ID.indexOf("GANTI")!==0){
+var PIXEL_ID="1265687265197976";
+if(PIXEL_ID.indexOf("1265687265197976")!==0){
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',PIXEL_ID);fbq('track','PageView');}
 </script>
