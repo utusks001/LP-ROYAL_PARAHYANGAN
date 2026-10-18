@@ -121,14 +121,14 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
     </div>
     <h1>Punya budget <em>Rp800 jutaan</em>? Saatnya pindah ke rumah modern 3 kamar dengan balkon dan taman.</h1>
     <p class="sub">Hunian modern dengan desain fungsional, hanya 13 menit ke Stasiun Whoosh Padalarang dan 10 menit ke IKEA. Cocok untuk keluarga yang ingin akses praktis ke Bandung.</p>
-    <div class="poster"><img src="https://cdn.scalev.com/uploads/1792308989/h2SRDrZdH0MclxHTFAVzMA/Promo.jpg" alt="Promo Royal Parahyangan - Rumah impian di Bandung, hanya 800 jutaan" fetchpriority="high"></div>
+    <div class="poster"><img referrerpolicy="no-referrer" decoding="async" src="https://drive.google.com/thumbnail?id=11Z2nvt7SD3VuHbGJ-88sf6cKhEghFCxT&sz=w1600" alt="Promo Royal Parahyangan - Rumah impian di Bandung, hanya 800 jutaan" fetchpriority="high"></div>
     <button class="btn btn-a pulse" onclick="openSurveyModal('hero')">Jadwalkan survey gratis</button>
     <p class="note">✅ Cek langsung posisi unit yang masih tersedia bersama tim marketing.</p>
   </div>
 </header>
 
 <div class="stats">
-  <div><b>Hanya 76</b><span>Unit rumah tersisa</span></div>
+  <div><b>76</b><span>Unit rumah</span></div>
   <div><b>3 KT</b><span>2 Kamar mandi</span></div>
   <div><b>13 mnt</b><span>Stasiun Whoosh</span></div>
   <div><b>Rp800 jt+</b><span>Harga mulai</span></div>
@@ -137,7 +137,7 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
 <section class="sec"><div class="wrap">
   <h2>Kenapa Memilih Royal Parahyangan?</h2>
   <p class="lead">Rumah modern dan lingkungan yang nyaman untuk tumbuh kembang keluarga, dengan akses mudah ke fasilitas penting.</p>
-  <img class="img" loading="lazy" src="https://cdn.scalev.com/uploads/1792308281/xtM0XMDbkJE6sAchEy9_Iw/royal-parahyangan.jpg"
+  <img class="img" loading="lazy" src="https://drive.google.com/thumbnail?id=1w-QsYzDeh2fJyzaRYegn74E1MYlw9Zy8&sz=w1600" alt="Balkon rumah Royal Parahyangan saat sore hari">
   <div class="rows">
     <div class="row"><b>Lokasi Strategis, Mudah ke Mana-Mana</b><span>Tol Padalarang ±15 menit, Stasiun Whoosh ±13 menit, IKEA dan pasar modern ±10 menit.</span></div>
     <div class="row"><b>Desain Modern dan Fungsional</b><span>3 kamar tidur, 2 kamar mandi, living room, kitchen, dan balkon untuk ruang tambahan.</span></div>
