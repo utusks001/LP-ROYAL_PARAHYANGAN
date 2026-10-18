@@ -342,6 +342,7 @@ document.getElementById('f').addEventListener('submit',function(e){
     "*Bismillaahirrahmaanirrahiim*",
     "Form Survey Royal Parahyangan 🏡",
     "di Jayamekar, Padalarang, Bandung Barat","",
+    "",
     "✅ *DATA KONSUMEN:*",
     "◾  Nama : "+nama,
     "◾  No WhatsApp : "+hp,
