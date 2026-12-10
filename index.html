@@ -122,8 +122,8 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
     </div>
     <h1>Punya budget <em>Rp800 jutaan</em>? Saatnya miliki rumah modern <em>3 kamar</em> dengan balkon & taman view pegunungan.</h1>
     <p class="sub">Hunian modern dengan desain fungsional, hanya 13 menit ke Stasiun Kereta Cepat Whoosh Padalarang, Gerbang Tol Padalarang 15 menit dan 10 menit ke IKEA. Cocok untuk keluarga yang ingin akses praktis ke Bandung.</p>
-    <!-- FIX: semua gambar dipindah ke folder /images, nama huruf kecil tanpa spasi -->
-    <div class="poster"><img decoding="async" src="/images/royal-parahyangan-promo.jpeg" alt="Promo Royal Parahyangan - Rumah impian di Bandung, hanya 800 jutaan" fetchpriority="high"></div>
+    <!-- Path gambar disesuaikan dengan nama file di root repo GitHub (huruf besar/kecil harus sama persis) -->
+    <div class="poster"><img decoding="async" src="/royal_parahyangan_promo5juta.jpeg" alt="Promo Royal Parahyangan - Rumah impian di Bandung, hanya 800 jutaan" fetchpriority="high"></div>
     <button class="btn btn-a pulse" onclick="openSurveyModal('hero')">Jadwalkan survey gratis</button>
     <p class="note">✅ Cek langsung posisi unit yang masih tersedia bersama tim marketing.</p>
   </div>
@@ -139,7 +139,7 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
 <section class="sec"><div class="wrap">
   <h2>Kenapa Memilih Royal Parahyangan?</h2>
   <p class="lead">Rumah modern dan lingkungan yang nyaman untuk tumbuh kembang keluarga, dengan akses mudah ke fasilitas penting.</p>
-  <img class="img" loading="lazy" src="/images/royal-parahyangan.jpg" alt="Balkon rumah Royal Parahyangan saat sore hari">
+  <img class="img" loading="lazy" src="/royal%20parahyangan.jpg" alt="Balkon rumah Royal Parahyangan saat sore hari">
   <div class="rows">
     <div class="row"><b>Lokasi Strategis, Mudah ke Mana-Mana</b><span>Tol Padalarang ±15 menit, Stasiun Whoosh ±13 menit, IKEA dan pasar modern ±10 menit.</span></div>
     <div class="row"><b>Desain Modern dan Fungsional</b><span>3 kamar tidur, 2 kamar mandi, living room, kitchen, dan balkon untuk ruang tambahan.</span></div>
@@ -151,12 +151,12 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
 <section class="sec dark"><div class="wrap">
   <h2>Tipe Braga - 3 Kamar Tidur</h2>
   <p class="lead">Dua pilihan lebar bangunan: Braga 5M (66/60) dan Braga 6M (80/72).</p>
-  <img class="img" loading="lazy" src="/images/living-room.png" alt="Living room modern Royal Parahyangan">
+  <img class="img" loading="lazy" src="/Living%20Room.png" alt="Living room modern Royal Parahyangan">
   <div class="rows">
     <div class="row"><b>Tipe Braga 5M</b><span>Luas bangunan 66 m² | Luas tanah 60 m²</span></div>
     <div class="row"><b>Tipe Braga 6M</b><span>Luas bangunan 80 m² | Luas tanah 72 m²</span></div>
   </div>
-  <img class="img" loading="lazy" src="/images/kitchen.png" alt="Dapur dengan kitchen set modern">
+  <img class="img" loading="lazy" src="/Kitchen.png" alt="Dapur dengan kitchen set modern">
   <ul class="chk">
     <li>3 kamar tidur dan 2 kamar mandi</li>
     <li>Living room dan kitchen yang fungsional</li>
@@ -180,15 +180,15 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
     <div><small>REKREASI</small>Wahoo Waterworld ±10 mnt</div>
     <div><small>OLAHRAGA</small>Parahyangan Golf ±15 mnt</div>
   </div>
-  <img class="img" loading="lazy" src="/images/lokasi.jpg" alt="Peta lokasi Royal Parahyangan">
-  <img class="img" loading="lazy" src="/images/akses.jpg" alt="Akses ke IKEA, tol, kereta cepat, dan fasilitas kesehatan" style="margin-top:0">
+  <img class="img" loading="lazy" src="/Lokasi.jpg" alt="Peta lokasi Royal Parahyangan">
+  <img class="img" loading="lazy" src="/Akses.jpg" alt="Akses ke IKEA, tol, kereta cepat, dan fasilitas kesehatan" style="margin-top:0">
   <button class="btn btn-a" onclick="openSurveyModal('lokasi')">Survey Lokasi Sekarang</button>
 </div></section>
 
 <section class="sec dark"><div class="wrap">
   <h2>Fasilitas Cluster</h2>
   <p class="lead">Beraktivitas bersama keluarga tanpa harus selalu keluar kawasan.</p>
-  <img class="img" loading="lazy" src="/images/fasilitas.jpg" alt="Fasilitas cluster Royal Parahyangan">
+  <img class="img" loading="lazy" src="/Fasilitas.jpg" alt="Fasilitas cluster Royal Parahyangan">
   <ul class="chk">
     <li>Masjid</li>
     <li>Security gate 24 jam + 1 gate system</li>
@@ -272,7 +272,7 @@ var WA_NUMBER = "6285117580176";   // format 62..., tanpa + dan spasi
 var SHEET_WEBHOOK = "";            // URL Google Apps Script (opsional)
 // Cadangan gambar dari branch main GitHub via jsDelivr (opsional).
 // Contoh: "https://cdn.jsdelivr.net/gh/USERNAME/REPO@main"  (tanpa garis miring di akhir)
-var IMG_FALLBACK = "";
+var IMG_FALLBACK = "https://cdn.jsdelivr.net/gh/utusks001/LP-ROYAL_PARAHYANGAN@main";
 
 // Jika gambar gagal dimuat dari Vercel, coba ambil dari GitHub (jsDelivr)
 (function(){
