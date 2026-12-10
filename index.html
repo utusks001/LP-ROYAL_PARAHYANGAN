@@ -7,13 +7,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<title>Royal Parahyangan Padalarang - Rumah Modern 3 Kamar Mulai Rp800 Jutaan</title>
-<meta name="description" content="Rumah modern 3 kamar tidur, 2 kamar mandi, balkon & carport di Jayamekar, Padalarang, Bandung Barat. Hanya 76 unit. Jadwalkan survey sekarang.">
+<title>Royal Parahyangan Padalarang | Rumah 3 Kamar Mulai Rp800 Jutaan, Booking Rp5 Juta</title>
+<meta name="description" content="Rumah modern 3 kamar tidur di Padalarang, Bandung Barat. Booking fee Rp5 juta, biaya awal dibantu hingga akad. 13 menit ke Stasiun Whoosh. Hanya 76 unit, jadwalkan survey gratis.">
 
-<!-- Meta Pixel: ganti PIXEL_ID di bagian KONFIGURASI (script di bawah) -->
+<!-- Meta Pixel -->
 <script>
 var PIXEL_ID="1265687265197976";
-if(PIXEL_ID.indexOf("1265687265197976")!==0){
+// FIX: kondisi lama (indexOf(PIXEL_ID)!==0) selalu false, jadi Pixel tidak pernah jalan
+if(/^\d{10,20}$/.test(PIXEL_ID)){
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',PIXEL_ID);fbq('track','PageView');}
 </script>
@@ -103,6 +104,7 @@ label{font-weight:700;font-size:13.5px;display:block;margin-bottom:5px}
 input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px 14px;border:1px solid #c5cdc7;border-radius:12px;background:#fff;color:var(--ink)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .err{color:#c62828;font-size:12.5px;display:none;margin-top:4px}
+.disc{font-size:11.5px;color:var(--mut);margin-top:12px}
 .tiny{font-size:11.5px;color:var(--mut);text-align:center}
 @media(prefers-reduced-motion:no-preference){.pulse{animation:p 2.5s ease-in-out infinite}@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}}
 </style>
@@ -110,7 +112,7 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
 <body>
 
 <div class="page">
-<div class="top">🔥 HANYA 76 UNIT RUMAH! CEK KETERSEDIAAN UNIT SEBELUM KEHABISAN</div>
+<div class="top">🔥 Hanya 76 unit &bull; Booking fee Rp5 juta &bull; Cek unit yang masih tersedia</div>
 
 <header class="hero">
   <div class="wrap">
@@ -119,58 +121,58 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
       <p class="loc">Jayamekar, Padalarang - Bandung Barat</p>
       <span class="rule"></span>
     </div>
-    <h1>Cukup bayar Booking fee <em>Rp 5 juta</em>, Kamu sudah bisa memiliki rumah modern <em>3 kamar</em> dengan balkon view pegunungan.</h1>
-    <p class="sub">Hunian modern dengan desain fungsional, hanya 13 menit ke Stasiun Kereta Cepat Whoosh Padalarang, Gerbang Tol Padalarang 15 menit dan 10 menit ke IKEA. Cocok untuk keluarga yang ingin akses praktis ke Bandung.</p>
-    <div class="poster"><img referrerpolicy="no-referrer" decoding="async" src="royal_parahyangan_promo5juta.jpeg" alt="Promo Royal Parahyangan - Rumah impian di Bandung, hanya 800 jutaan" fetchpriority="high"></div>
-    <button class="btn btn-a pulse" onclick="openSurveyModal('hero')">Jadwalkan survey gratis</button>
-    <p class="note">✅ Cek langsung posisi unit yang masih tersedia bersama tim marketing.</p>
+    <h1>Rumah Modern 3 Kamar dengan Balkon dan Taman view pegunungan di Padalarang. Amankan Unit Anda dengan <em>Booking Fee Rp5 Juta</em>.</h1>
+    <p class="sub">13 menit ke Stasiun Whoosh Padalarang, 15 menit ke Gerbang Tol Padalarang, dan 10 menit ke IKEA. Biaya awal hingga akad dibantu developer, jadi Anda cukup menyiapkan booking fee.</p>
+    <div class="poster"><img decoding="async" src="/royal_parahyangan_promo5juta.jpeg" alt="Promo Royal Parahyangan: booking fee Rp5 juta, harga mulai Rp800 jutaan" fetchpriority="high"></div>
+    <button class="btn btn-a pulse" onclick="openSurveyModal('hero')">Jadwalkan Survey Gratis</button>
+    <p class="note">✅ Tim marketing akan mengonfirmasi jadwal dan unit yang masih tersedia via WhatsApp.</p>
   </div>
 </header>
 
 <div class="stats">
-  <div><b>76</b><span>Unit rumah</span></div>
-  <div><b>3 KT</b><span>2 Kamar mandi</span></div>
-  <div><b>13 mnt</b><span>Stasiun Whoosh</span></div>
-  <div><b>Rp800 jt+</b><span>Harga mulai</span></div>
+  <div><b>76</b><span>Unit terbatas</span></div>
+  <div><b>3 KT</b><span>+ 2 Kamar mandi</span></div>
+  <div><b>13 mnt</b><span>Ke Whoosh</span></div>
+  <div><b>Rp5 jt</b><span>Booking fee</span></div>
 </div>
 
 <section class="sec"><div class="wrap">
-  <h2>Kenapa Memilih Royal Parahyangan?</h2>
-  <p class="lead">Rumah modern dan lingkungan yang nyaman untuk tumbuh kembang keluarga, dengan akses mudah ke fasilitas penting.</p>
+  <h2>Alasan Memilih Royal Parahyangan</h2>
+  <p class="lead">Rumah modern di cluster yang tertata, dengan akses cepat ke stasiun kereta cepat, tol, dan pusat belanja.</p>
   <img class="img" loading="lazy" src="royal parahyangan.jpg" alt="Balkon rumah Royal Parahyangan saat sore hari">
   <div class="rows">
-    <div class="row"><b>Lokasi Strategis, Mudah ke Mana-Mana</b><span>Tol Padalarang ±15 menit, Stasiun Whoosh ±13 menit, IKEA dan pasar modern ±10 menit.</span></div>
-    <div class="row"><b>Desain Modern dan Fungsional</b><span>3 kamar tidur, 2 kamar mandi, living room, kitchen, dan balkon untuk ruang tambahan.</span></div>
-    <div class="row"><b>Fasilitas Kawasan Keluarga</b><span>Masjid, security gate 24 jam, playground, taman tematik, dan lapangan basket.</span></div>
-    <div class="row"><b>Eksklusif, Hanya 76 Unit</b><span>Jumlah unit terbatas, jadi lingkungan tetap nyaman dan tertata.</span></div>
+    <div class="row"><b>Akses Cepat ke Bandung dan Jakarta</b><span>Stasiun Whoosh Padalarang ±13 menit, Gerbang Tol Padalarang ±15 menit, IKEA dan pasar modern ±10 menit.</span></div>
+    <div class="row"><b>Ruang Lega untuk Keluarga</b><span>3 kamar tidur, 2 kamar mandi, ruang keluarga, dapur, balkon, carport, serta taman depan dan belakang.</span></div>
+    <div class="row"><b>Lingkungan Aman dan Nyaman</b><span>One gate system dengan keamanan 24 jam, masjid, playground, taman tematik, dan lapangan basket.</span></div>
+    <div class="row"><b>Hanya 76 Unit</b><span>Kawasan tidak padat, sehingga lingkungan tetap tenang dan privasi lebih terjaga.</span></div>
   </div>
 </div></section>
 
 <section class="sec dark"><div class="wrap">
-  <h2>Tipe Braga - 3 Kamar Tidur</h2>
-  <p class="lead">Dua pilihan lebar bangunan: Braga 5M (66/60) dan Braga 6M (80/72).</p>
-  <img class="img" loading="lazy" src="Living Room.png" alt="Living room modern Royal Parahyangan">
+  <h2>Tipe Braga: 3 Kamar Tidur, 2 Pilihan Ukuran</h2>
+  <p class="lead">Pilih sesuai kebutuhan keluarga Anda.</p>
+  <img class="img" loading="lazy" src="Living Room.png" alt="Ruang keluarga modern Royal Parahyangan">
   <div class="rows">
-    <div class="row"><b>Tipe Braga 5M</b><span>Luas bangunan 66 m² | Luas tanah 60 m²</span></div>
-    <div class="row"><b>Tipe Braga 6M</b><span>Luas bangunan 80 m² | Luas tanah 72 m²</span></div>
+    <div class="row"><b>Braga 5M</b><span>Luas bangunan 66 m² | Luas tanah 60 m²</span></div>
+    <div class="row"><b>Braga 6M</b><span>Luas bangunan 80 m² | Luas tanah 72 m²</span></div>
   </div>
   <img class="img" loading="lazy" src="Kitchen.png" alt="Dapur dengan kitchen set modern">
   <ul class="chk">
     <li>3 kamar tidur dan 2 kamar mandi</li>
-    <li>Living room dan kitchen yang fungsional</li>
-    <li>Balcony untuk menikmati suasana rumah</li>
+    <li>Ruang keluarga dan dapur dengan tata ruang fungsional</li>
+    <li>Balkon untuk bersantai di sore hari</li>
     <li>Carport untuk kendaraan keluarga</li>
     <li>Taman depan dan belakang</li>
   </ul>
-  <button class="btn btn-a" style="margin-top:22px" onclick="openSurveyModal('tipe')">Lihat Unit Langsung</button>
+  <button class="btn btn-a" style="margin-top:22px" onclick="openSurveyModal('tipe')">Lihat Unit Secara Langsung</button>
 </div></section>
 
 <section class="sec" style="background:#fbf6e8"><div class="wrap">
-  <h2>Lokasi Strategis, Dekat ke Semua</h2>
+  <h2>Dekat ke Stasiun, Tol, dan Pusat Belanja</h2>
   <p class="lead">Perkiraan waktu tempuh dari Royal Parahyangan:</p>
   <div class="free">
-    <div><small>TRANSPORTASI</small>Tol Padalarang ±15 mnt</div>
     <div><small>TRANSPORTASI</small>Stasiun Whoosh ±13 mnt</div>
+    <div><small>TRANSPORTASI</small>Tol Padalarang ±15 mnt</div>
     <div><small>BELANJA</small>IKEA ±10 mnt</div>
     <div><small>BELANJA</small>Pasar Modern ±10 mnt</div>
     <div><small>KESEHATAN</small>RS Cahya Kawaluyaan ±12 mnt</div>
@@ -178,93 +180,73 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
     <div><small>REKREASI</small>Wahoo Waterworld ±10 mnt</div>
     <div><small>OLAHRAGA</small>Parahyangan Golf ±15 mnt</div>
   </div>
-  <img class="img" loading="lazy" src="Lokasi.jpg" alt="Peta lokasi Royal Parahyangan">
-  <img class="img" loading="lazy" src="Akses.jpg" alt="Akses ke IKEA, tol, kereta cepat, dan fasilitas kesehatan" style="margin-top:0">
-  <button class="btn btn-a" onclick="openSurveyModal('lokasi')">Survey Lokasi Sekarang</button>
+  <img class="img" loading="lazy" src="/Lokasi.jpg" alt="Peta lokasi Royal Parahyangan">
+  <img class="img" loading="lazy" src="/Akses.jpg" alt="Akses ke IKEA, tol, kereta cepat, dan fasilitas kesehatan" style="margin-top:0">
+  <button class="btn btn-a" onclick="openSurveyModal('lokasi')">Jadwalkan Survey Lokasi</button>
 </div></section>
 
 <section class="sec dark"><div class="wrap">
-  <h2>Fasilitas Cluster</h2>
-  <p class="lead">Beraktivitas bersama keluarga tanpa harus selalu keluar kawasan.</p>
-  <img class="img" loading="lazy" src="Fasilitas.jpg" alt="Fasilitas cluster Royal Parahyangan">
+  <h2>Fasilitas Cluster untuk Keseharian Keluarga</h2>
+  <p class="lead">Anak bisa bermain dan keluarga beraktivitas dengan tenang tanpa keluar kawasan.</p>
+  <img class="img" loading="lazy" src="/Fasilitas.jpg" alt="Fasilitas cluster Royal Parahyangan">
   <ul class="chk">
-    <li>Masjid</li>
-    <li>Security gate 24 jam + 1 gate system</li>
+    <li>Masjid di dalam kawasan</li>
+    <li>One gate system dengan keamanan 24 jam</li>
     <li>Playground dan taman tematik</li>
     <li>Lapangan basket</li>
   </ul>
 </div></section>
 
 <section class="sec" style="background:#fff8e1"><div class="wrap">
-  <h2>Semua Biaya Awal Dibantu Sampai Akad!</h2>
-  <p class="lead">Cukup bayar booking fee Rp 5 Juta saja. Biaya-biaya berikut kami gratiskan:</p>
+  <h2>Biaya Awal Dibantu hingga Akad</h2>
+  <p class="lead">Cukup siapkan booking fee Rp5 juta. Biaya berikut ditanggung developer:</p>
   <div class="free">
     <div><small>GRATIS</small>BPHTB</div>
-    <div><small>GRATIS</small>Biaya Notaris</div>
-    <div><small>GRATIS</small>Biaya KPR</div>
+    <div><small>GRATIS</small>Biaya notaris</div>
+    <div><small>GRATIS</small>Biaya proses KPR</div>
     <div><small>GRATIS</small>PPN 11%</div>
-    <div><small>GRATIS</small>Balik Nama</div>
-    <div><small>LEGAL</small>Sertifikat HGB</div>
+    <div><small>GRATIS</small>Balik nama</div>
+    <div><small>LEGALITAS</small>Sertifikat HGB</div>
   </div>
-  <button class="btn btn-a" style="margin-top:20px" onclick="openSurveyModal('promo')">Ambil Promo &amp; Jadwalkan Survey</button>
+  <p class="disc">*Syarat dan ketentuan berlaku. Promo berlaku untuk unit dan periode tertentu, konfirmasi detailnya ke tim marketing.</p>
+  <button class="btn btn-a" style="margin-top:18px" onclick="openSurveyModal('promo')">Ambil Promo &amp; Jadwalkan Survey</button>
 </div></section>
-
-<!-- <section class="sec price"><div class="wrap c">
-  <p style="color:#b8e0cf;font-size:13px;font-weight:600">Harga Subsidi Resmi Pemerintah</p>
-  <p class="big">Rp 800 Juta</p>
-  <p style="font-size:13.5px;color:#d5efe3">DP 0% | Booking Promo Rp 5.000.000 </p>
-  
-  <div class="box">
-    <h3>Harga Sudah Termasuk:</h3>
-    <ul>
-      <li>PPN 11%, IMB/PBG</li>
-      <li>Sambungan listrik &amp; air bersih</li>
-      <li>Subsidi biaya proses KPR</li>
-    </ul>
-    <h3>Syarat Pengajuan Berkas:</h3>
-    <ul>
-      <li>KTP suami & istri, KK, NPWP, Buku Nikah</li>
-      <li>BPJS Ketenagakerjaan, pas foto 3x4</li>
-      <li>Surat keterangan kerja asli, slip gaji & rekening koran 3 bulan</li>
-      <li>Usia 21-45 tahun, bekerja di Banten / Jabodetabek</li>
-      <li>BI Checking dalam kondisi lancar</li>
-    </ul>
-  </div></section> -->
 
 <section class="sec price"><div class="wrap c">
   <p style="color:#d0e3cc;font-size:13px;font-weight:600">Rumah Modern di Padalarang, Bandung Barat</p>
   <p class="big">Mulai Rp800 Jutaan</p>
-  <p style="font-size:13.5px;color:#e2eddf">Tipe Braga 5M (66/60) dan Braga 6M (80/72)</p>
+  <p style="font-size:13.5px;color:#e2eddf">Tipe Braga 5M (66/60) dan Braga 6M (80/72) | Booking fee Rp5 juta</p>
   <div class="box">
-    <h3>Kedua Tipe Mendapatkan:</h3>
+    <h3>Yang Anda Dapatkan di Kedua Tipe:</h3>
     <ul>
       <li>3 kamar tidur, 2 kamar mandi</li>
-      <li>Living room dan kitchen</li>
-      <li>Balcony dan carport</li>
-      <li>Taman depan &amp; belakang</li>
+      <li>Ruang keluarga dan dapur</li>
+      <li>Balkon dan carport</li>
+      <li>Taman depan dan belakang</li>
     </ul>
     <h3>Info Harga &amp; Unit:</h3>
     <ul>
-      <li>Total 76 unit (area Braga dan Dago)</li>
-      <li>Hubungi marketing untuk harga dan ketersediaan terbaru</li>
+      <li>Total 76 unit di area Braga dan Dago</li>
+      <li>Harga dan ketersediaan dapat berubah, hubungi marketing untuk info terbaru</li>
     </ul>
   </div>
-  <button class="btn btn-a" onclick="openSurveyModal('harga')">Jadwalkan Survey Sekarang</button>
+  <button class="btn btn-a" onclick="openSurveyModal('harga')">Cek Harga &amp; Unit Tersedia</button>
 </div></section>
 
 <section class="sec"><div class="wrap">
   <h2>Pertanyaan yang Sering Diajukan</h2>
-  <details><summary>Royal Parahyangan berlokasi di mana?</summary><div>Di Jayamekar, Padalarang, Kabupaten Bandung Barat, Jawa Barat.</div></details>
-  <details><summary>Ada tipe rumah apa saja?</summary><div>Saat ini katalog menampilkan pilihan Tipe Braga 5M (66/60) dan Braga 6M (80/72).</div></details>
-  <details><summary>Berapa jumlah kamar tidurnya?</summary><div>Kedua tipe Braga memiliki 3 kamar tidur dan 2 kamar mandi.</div></details>
-  <details><summary>Apa saja fasilitas di dalam rumah? 🏡✨</summary><div>🌿 Taman depan &amp; belakang<br>🚗 Carport<br>🛏️ 3 kamar tidur<br>🚿 2 kamar mandi<br>🛋️ Living room<br>🍳 Kitchen<br>🌤️ Balcony<br><br>Semua dirancang untuk menunjang kebutuhan hunian keluarga agar lebih nyaman, fungsional, dan menyenangkan. 🏡❤️</div></details>
-  <details><summary>🚗🚆 Bagaimana akses dari Royal Parahyangan?</summary><div>Akses praktis menuju moda transportasi utama:<br>🚗 Gerbang Tol Padalarang ±15 menit<br>🚆 Stasiun Whoosh Padalarang ±13 menit<br><br>📍 Dengan akses ini, perjalanan menuju berbagai area di Bandung dan sekitarnya menjadi lebih mudah.</div></details>
-  <details><summary>🛍️ Apa saja fasilitas umum di sekitar Royal Parahyangan?</summary><div>🛍️ IKEA<br>🎓 Fasilitas pendidikan<br>🏥 Rumah sakit<br>🛒 Pasar modern<br>🌊 Wahoo Waterworld<br>⛳ Parahyangan Golf</div></details>
-  <details><summary>🏡 Berapa jumlah unit di Royal Parahyangan?</summary><div>Total 🎯 <b>76 unit rumah</b>. Dengan jumlah unit yang terbatas, calon pembeli disarankan mengecek ketersediaan unit terbaru kepada marketing.</div></details>
-  <details><summary>Bagaimana cara menjadwalkan survey lokasi?</summary><div>Tekan tombol "Jadwalkan survey", isi nama dan nomor WhatsApp, lalu pilih waktu kunjungan. Tim marketing akan mengonfirmasi via WhatsApp.</div></details>
+  <details><summary>Di mana lokasi Royal Parahyangan?</summary><div>Di Jayamekar, Padalarang, Kabupaten Bandung Barat, Jawa Barat. Sekitar 13 menit ke Stasiun Whoosh Padalarang dan 15 menit ke Gerbang Tol Padalarang.</div></details>
+  <details><summary>Berapa booking fee-nya, dan biaya apa saja yang ditanggung?</summary><div>Booking fee Rp5 juta. BPHTB, biaya notaris, biaya proses KPR, PPN, dan balik nama ditanggung developer. Syarat dan ketentuan berlaku.</div></details>
+  <details><summary>Ada tipe rumah apa saja?</summary><div>Tipe Braga 5M (LB 66 m² / LT 60 m²) dan Braga 6M (LB 80 m² / LT 72 m²). Keduanya memiliki 3 kamar tidur dan 2 kamar mandi.</div></details>
+  <details><summary>Apa saja yang ada di dalam rumah?</summary><div>3 kamar tidur, 2 kamar mandi, ruang keluarga, dapur, balkon, carport, serta taman depan dan belakang.</div></details>
+  <details><summary>Apakah bisa dibeli dengan KPR?</summary><div>Bisa. Biaya proses KPR termasuk dalam promo. Tim marketing akan membantu informasi pengajuannya.</div></details>
+  <details><summary>Bagaimana status legalitasnya?</summary><div>Sertifikat HGB.</div></details>
+  <details><summary>Fasilitas apa saja yang ada di sekitar kawasan?</summary><div>IKEA, pasar modern, RS Cahya Kawaluyaan, sekolah Al-Irsyad dan BPK Penabur, Wahoo Waterworld, dan Parahyangan Golf, semuanya dalam 10–15 menit.</div></details>
+  <details><summary>Berapa unit yang tersedia?</summary><div>Total 76 unit. Karena jumlahnya terbatas, sebaiknya cek ketersediaan unit terbaru ke tim marketing sebelum survey.</div></details>
+  <details><summary>Bagaimana cara menjadwalkan survey?</summary><div>Tekan tombol "Jadwalkan Survey", isi nama dan nomor WhatsApp, lalu pilih hari dan jam kunjungan. Tim marketing akan mengonfirmasi via WhatsApp.</div></details>
 </div></section>
 
-<footer>Jayamekar, Padalarang, Kabupaten Bandung Barat<br>Gambar bersifat ilustrasi. Harga dan ketersediaan unit dapat berubah.<br>&copy; 2026 Royal Parahyangan. All Rights Reserved.</footer>
+<footer>Royal Parahyangan, Jayamekar, Padalarang, Kabupaten Bandung Barat<br>Gambar bersifat ilustrasi. Harga, promo, dan ketersediaan unit dapat berubah sewaktu-waktu. Syarat dan ketentuan berlaku.<br>&copy; 2026 Royal Parahyangan. All Rights Reserved.</footer>
 </div>
 
 <div class="bar">
@@ -277,7 +259,7 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
     <div class="hd">
       <button class="x" type="button" onclick="closeSurveyModal()" aria-label="Tutup">&times;</button>
       <h2 id="ttl">Jadwalkan Survey Royal Parahyangan</h2>
-      <p>Isi data singkat di bawah, pilih waktu, tim kami konfirmasi via WhatsApp.</p>
+      <p>Isi data singkat di bawah. Tim marketing akan mengonfirmasi jadwal via WhatsApp.</p>
     </div>
     <form id="f" novalidate>
       <div><label for="nama">Nama Lengkap</label><input id="nama" autocomplete="name" placeholder="Masukkan nama lengkap" required></div>
@@ -295,7 +277,7 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
       </div>
       <div><label for="tanya">Catatan / Pertanyaan (Opsional)</label><textarea id="tanya" rows="2" placeholder="Tuliskan jika ada yang ingin ditanyakan"></textarea></div>
       <button class="btn btn-a" id="sb" type="submit">Kirim &amp; Lanjut ke WhatsApp</button>
-      <p class="tiny">🔒 Data Anda aman dan hanya diteruskan ke tim resmi marketing Royal Parahyangan.</p>
+      <p class="tiny">🔒 Data Anda hanya digunakan oleh tim marketing resmi Royal Parahyangan untuk menindaklanjuti survey.</p>
     </form>
   </div>
 </div>
@@ -303,7 +285,21 @@ input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:12px
 <script>
 // ===== KONFIGURASI (GANTI) =====
 var WA_NUMBER = "6285117580176";   // format 62..., tanpa + dan spasi
-var SHEET_WEBHOOK = "";            // URL Google Apps Script (opsional, kosongkan jika tidak dipakai)
+var SHEET_WEBHOOK = "";            // URL Google Apps Script (opsional)
+
+// Jika gambar gagal dimuat dari Vercel, coba ambil dari GitHub (jsDelivr)
+(function(){
+  if(!IMG_FALLBACK)return;
+  function swap(im){
+    if(im.dataset.fb)return;
+    im.dataset.fb="1";
+    im.src=IMG_FALLBACK+im.getAttribute('src');
+  }
+  [].forEach.call(document.querySelectorAll('img'),function(im){
+    if(im.complete&&im.naturalWidth===0&&im.currentSrc)swap(im);
+    im.addEventListener('error',function(){swap(im);});
+  });
+})();
 
 function track(type,name,params,opts){try{if(typeof fbq==='function')fbq(type,name,params||{},opts||{});}catch(e){}}
 function cookie(n){var m=document.cookie.match('(^|;)\\s*'+n+'=([^;]+)');return m?m[2]:'';}
@@ -343,7 +339,7 @@ function openNewTab(url){
 }
 function chatWA(src){
   track('track','Lead',{content_name:'WA Langsung',source:src});
-  openNewTab(waUrl("Halo Marketing Royal Parahyangan, saya tertarik dengan rumah di Padalarang. Bisa dibantu info unit tersedia dan jadwal survey terdekat?"));
+  openNewTab(waUrl("Halo Marketing Royal Parahyangan, saya tertarik dengan rumah di Padalarang. Boleh minta info unit yang masih tersedia, promo booking fee Rp5 juta, dan jadwal survey terdekat?"));
 }
 
 document.getElementById('f').addEventListener('submit',function(e){
@@ -378,7 +374,6 @@ document.getElementById('f').addEventListener('submit',function(e){
     "*Bismillaahirrahmaanirrahiim*",
     "Form Survey Royal Parahyangan 🏡",
     "di Jayamekar, Padalarang, Bandung Barat","",
-    "",  
     "✅ *DATA KONSUMEN:*",
     "◾  Nama : "+nama,
     "◾  No WhatsApp : "+hp,
